@@ -31,12 +31,12 @@ spec:
           volumeMounts:
             - name: data
               mountPath: /data
-            - name: backup        # ✅ AJOUTÉ
-              mountPath: /backup  # ✅ AJOUTÉ
+            - name: backup        
+              mountPath: /backup  
       volumes:
         - name: data
           persistentVolumeClaim:
             claimName: pra-data
-        - name: backup            # ✅ AJOUTÉ
-          persistentVolumeClaim:  # ✅ AJOUTÉ
-            claimName: pra-backup # ✅ AJOUTÉ
+        - name: backup            
+          persistentVolumeClaim:  
+            claimName: pra-backup 
