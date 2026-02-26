@@ -320,7 +320,8 @@ Difficulté : Moyenne (~2 heures)
 * last_backup_file : nom du dernier backup présent dans /backup
 * backup_age_seconds : âge du dernier backup
 
-*..**Déposez ici une copie d'écran** de votre réussite..*
+<img width="932" height="272" alt="image" src="https://github.com/user-attachments/assets/440cb995-41ef-4b98-8f45-7234d4a9ed6d" />
+
 
 ---------------------------------------------------
 ### **Atelier 2 : Choisir notre point de restauration**  
